@@ -26,7 +26,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/uOEW0AVzqfN8gA6aU">
+  <a href="https://share.google/npQ0VPYPyNjHYx9fl">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20GUIDE-1E3A8A?style=for-the-badge&logo=google&labelColor=1C1917&color=A3E635" alt="Open the Guide" />
   </a>
 </div>
@@ -206,7 +206,7 @@ Open only the port.
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/uOEW0AVzqfN8gA6aU">
+  <a href="https://share.google/npQ0VPYPyNjHYx9fl">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20GUIDE-1E3A8A?style=for-the-badge&logo=google&labelColor=1C1917&color=A3E635" alt="Start the Guide" />
   </a>
 </div>
@@ -327,7 +327,7 @@ Yes — reproducible.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/uOEW0AVzqfN8gA6aU">
+  <a href="https://share.google/npQ0VPYPyNjHYx9fl">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20GUIDE-1E3A8A?style=for-the-badge&logo=google&labelColor=1C1917&color=A3E635" alt="Open the Guide" />
   </a>
 </div>
